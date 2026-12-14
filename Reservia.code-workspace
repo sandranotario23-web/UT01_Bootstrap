@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../../Reservia"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Reservia"
+	}
+}

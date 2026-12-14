@@ -12,50 +12,75 @@
 </head>
 
 <body>
-    <header class="">
-        <div class="container-fluid d-flex justify-content-between align-items-center">
-            <div class="d-flex align-items-center gap-3">
-                <img src="imagenes/logo.webp" alt="Logo Reservia" class="w-50">
-                <ul class="list-unstyled d-flex gap-3 mb-0">
-                    <li class=""><a href="index.html" class="text-decoration-none">Inicio</a></li>
-                    <li class=""><a href="#" class="text-decoration-none">Explorar</a></li>
-                    <li class=""><a href="#" class="text-decoration-none">Mis reservas</a></li>
-                    <li class=""><a href="#" class="text-decoration-none">Ayuda</a></li>
-                </ul>
-            </div>
-            <div class="d-flex align-items-center gap-3">
-                <div class="input-group" role="search">
-                    <span class="input-group-text">
-                        <i class="fa-solid fa-magnifying-glass"></i>
-                    </span>
-                    <input class="form-control" type="search" placeholder="Buscar">
-                </div>
-                <div class="">
-                    <img src="imagenes/user.png" alt="Avatar" class="img-fluid" width="50">
-                </div>
-            </div>
+    
+<header class="container border-bottom">
+    <div class="container d-flex justify-content-between align-items-center p-2">
+
+        <div class="d-flex align-items-center gap-4">
+
+            <img src="imagenes/logo.webp" alt="Logo Reservia" class="logo-thumb">
+
+            <ul class="list-unstyled d-flex gap-4 mb-0">
+                <li>
+                    <a href="index.html" class="text-decoration-none text-dark">Inicio</a>
+                </li>
+                <li>
+                    <a href="#" class="text-decoration-none text-secondary">Explorar</a>
+                </li>
+                <li>
+                    <a href="#" class="text-decoration-none text-secondary">Mis reservas</a>
+                </li>
+                <li>
+                    <a href="#" class="text-decoration-none text-secondary">Ayuda</a>
+                </li>
+            </ul>
+
         </div>
-    </header>
+
+        <div class="d-flex align-items-center gap-3">
+
+            <div class="input-group" role="search">
+                <span class="input-group-text bg-white border-end-0">
+                    <i class="fa-solid fa-magnifying-glass text-secondary"></i>
+                </span>
+                <input class="form-control" type="search" placeholder="Buscar">
+            </div>
+
+            <div>
+                <img src="imagenes/user.png" alt="Avatar" class="avatar-thumb rounded-circle">
+            </div>
+
+        </div>
+
+    </div>
+</header>
+
     <div class=""></div>
 
-    <main class="">
-        <section class="">
-            <div class="">
-                <img src="imagenes/hotel-banner.png" alt="Reservia" class="">
-                <div class=""></div>
-            </div>
-
-            <div class="">
-                <h1 class="">Descubre tu próximo hogar lejos de casa</h1>
-                <p class="">Reserva alojamientos únicos en todo el mundo</p>
-                <form class="" role="search">
-                    <input class="" type="search" placeholder="A dónde">
-                    <button class="" type="submit">Buscar</button>
-                </form>
+    <main class="container">
+        <section class="container mt-4">
+            <div class="ratio hero-pic rounded overflow-hidden">
+                <img src="imagenes/hotel-banner.png"
+                    alt="Reservia"
+                    class="w-100 h-100 object-fit-cover">
+                <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark bg-opacity-50"></div>
+                <div class="position-absolute top-50 start-0 translate-middle-y text-white p-4">
+                    <h1 class="fw-bold text-shadow-custom">Descubre tu próximo hogar lejos de casa</h1>
+                    <p class="text-shadow-custom">Reserva alojamientos únicos en todo el mundo</p>
+                    <form class="input-group hero-search bg-white rounded-pill p-1" role="search">
+                        <input class="form-control border-0 rounded-pill"
+                            type="search"
+                            placeholder="A dónde">
+                        <button class="btn btn-primary rounded-pill" type="submit">
+                            Buscar
+                        </button>
+                    </form>
+                </div>
             </div>
         </section>
 
-        <section class="">
+
+        <section class="container">
             <div class="">
                 <h2 class="">Alojamientos destacados</h2>
                 <div class="">
@@ -96,7 +121,7 @@
             </div>
 
             <div class="">
-                <h2 class="">Los más reservados</h2>
+                <h2 class="h3 fw-bold">Los más reservados</h2>
                 <div class="">
                     <div class="">
                         <a class="" href="detalles">
@@ -109,25 +134,25 @@
                             </div>
                         </a>
                     </div>
-                    <div class="">
+                    <div class="col-12 col-md-6 col-lg-4">
                         <a class="" href="detalles.html">
                             <div class="">
-                                <img src="imagenes/hoteles/6.png" alt="Refugio de Montaña" class="">
+                                <img src="imagenes/hoteles/6.png" alt="Refugio de Montaña" class="card-img-top">
                             </div>
-                            <div class="">
-                                <h5 class="">Refugio de Montaña</h5>
-                                <p class="">Disfruta de la tranquilidad en nuestro refugio de montaña con actividades al aire libre.</p>
+                            <div class="card-body">
+                                <h5 class="card-title">Refugio de Montaña</h5>
+                                <p class="card-text">Disfruta de la tranquilidad en nuestro refugio de montaña con actividades al aire libre.</p>
                             </div>
                         </a>
                     </div>
-                    <div class="">
+                    <div class="col-12 col-md-6 col-lg-4">
                         <a class="" href="detalles.html">
-                            <div class="">
-                                <img src="imagenes/hoteles/7.png" alt="Hotel en el Centro" class="">
+                            <div class="card-body">
+                                <img src="imagenes/hoteles/7.png" alt="Hotel en el Centro" class="card-img-top">
                             </div>
-                            <div class="">
-                                <h5 class="">Hotel en el Centro</h5>
-                                <p class="">Hospédate en nuestro hotel céntrico con fácil acceso a los principales puntos de interés.</p>
+                            <div class="card-body">
+                                <h5 class="card-title">Hotel en el Centro</h5>
+                                <p class="card-text">Hospédate en nuestro hotel céntrico con fácil acceso a los principales puntos de interés.</p>
                             </div>
                         </a>
                     </div>
